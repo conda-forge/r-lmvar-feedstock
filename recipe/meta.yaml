@@ -3,7 +3,7 @@
 
 package:
   name: r-lmvar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c6ae94f42bb4d02ccb5c8c961440ed6ad9b5222fbb9b98efafc497f93df23673
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
